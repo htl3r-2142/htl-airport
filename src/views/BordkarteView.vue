@@ -86,6 +86,7 @@ const sitz = "23F";
         </div>
       </div>
     </div>
+    <p class="hinweis">Drücke <strong>Enter</strong> und flieg los ✈</p>
   </section>
 </template>
 
@@ -234,9 +235,22 @@ const sitz = "23F";
   );
 }
 
+/* Hinweis erscheint erst, wenn die Karte fertig gedruckt ist */
 .hinweis {
-  font-size: var(--fs-text);
+  font-size: var(--fs-gross);
   color: var(--c-text-leise);
+  animation: einblenden 0.6s 3.5s both;
+}
+
+@keyframes einblenden {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .passagier {
