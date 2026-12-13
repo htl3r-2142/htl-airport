@@ -1,6 +1,7 @@
 <script setup>
-import { onMounted } from "vue";
+import { onMounted, onUnmounted } from "vue";
 import { useRouter } from "vue-router";
+import { useTastatur } from "@/composables/useTastatur.js";
 import { reise } from "@/stores/reise.js";
 import { kategorien } from "@/data/kategorien.js";
 
@@ -18,7 +19,34 @@ const boarding = new Date().toLocaleTimeString("de-AT", {
 });
 
 const sitz = "23F";
+let druckFertig = false;
+let timer = null;
 
+onMounted(() => {
+  if (!unter) {
+    router.push("/");
+    return;
+  }
+
+  timer = setTimeout(() => {
+    druckFertig = true;
+  }, 3500);
+});
+
+onUnmounted(() => {
+  clearTimeout(timer);
+});
+
+function losfliegen() {
+  if (!druckFertig) {
+    return;
+  }
+  router.push("/reise");
+}
+
+useTastatur((aktion) => {
+  if (aktion === "BESTAETIGEN") losfliegen();
+});
 </script>
 
 <template>
@@ -237,7 +265,7 @@ const sitz = "23F";
 
 /* Hinweis erscheint erst, wenn die Karte fertig gedruckt ist */
 .hinweis {
-  font-size: var(--fs-gross);
+  font-size: var(--fs-gross2);
   color: var(--c-text-leise);
   animation: einblenden 0.6s 3.5s both;
 }
