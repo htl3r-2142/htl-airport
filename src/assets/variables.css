@@ -18,6 +18,10 @@ html {
   --c-fokus: #7fd4ff;
   --c-fehler: #ff5c5c;
 
+    /* Reise-Karte */
+  --c-meer: #0b1a30;
+  --c-grenze: #5b7fb5;
+
   /* Bordkarte (helles Papier) */
   --c-ticket: #f6f4ef;
   --c-ticket-abriss: #ebe6dc;

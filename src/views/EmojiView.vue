@@ -33,7 +33,7 @@ useTastatur((aktion) => {
 </script>
 <template>
   <section class="screen emoji-seite">
-    <h1>{{ reise.name }}, bitte wähle dein Emoji aus</h1>
+    <h1>{{ reise.name }}, bitte wähle dein Passbild aus</h1>
 
     <div class="emoji-raster">
       <button
@@ -59,6 +59,7 @@ useTastatur((aktion) => {
   align-items: center;
   text-align: center;
   justify-content: center;
+  gap: var(--sp-5);
 }
 
 h1 {

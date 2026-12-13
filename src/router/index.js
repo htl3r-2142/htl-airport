@@ -5,6 +5,7 @@ import EmojiView from "@/views/EmojiView.vue"
 import CheckinView from "@/views/CheckinView.vue";
 import UnterkategorieView from "@/views/UnterkategorieView.vue";
 import BordkarteView from "@/views/BordkarteView.vue";
+import ReiseView from "@/views/ReiseView.vue";
 
 const router = createRouter ({
     history: createWebHashHistory(import.meta.env.BASE_URL),
@@ -15,6 +16,7 @@ const router = createRouter ({
         {path: "/checkin", name: "checkin", component: CheckinView},
         {path: "/unterkategorie", name: "unterkategorie", component: UnterkategorieView},
         {path: "/bordkarte", name: "bordkarte", component: BordkarteView},
+        {path: "/reise", name: "reise", component: ReiseView},
     ],
 })
 

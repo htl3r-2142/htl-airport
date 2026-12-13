@@ -1,1 +1,17 @@
-{ "absolventen": [] }
+{ "absolventen": [
+    {
+      "id": "b1",
+      "beispiel": true,
+      "anzeigename": "Lena",
+      "avatar": "eule",
+      "unterkategorie": "it-security",
+      "taetigkeit": "Security-Analystin",
+      "bereich": "Große Firma",
+      "hochschule": "",
+      "stadt": "Graz",
+      "land": "Österreich",
+      "lat": 47.07,
+      "lon": 15.44,
+      "satz": "Hab keine Angst vor Fehlern – da lernst du am meisten."
+    }
+] }
