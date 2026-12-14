@@ -5,6 +5,8 @@ export const reise = reactive({
   emoji: null,
   kategorie: null,
   unterkategorie: null,
+  // Absolvent:in, zu der gereist wird (Eintrag aus absolventen.json)
+  absolvent: null,
 })
 
 export function reiseZuruecksetzen() {
@@ -12,4 +14,5 @@ export function reiseZuruecksetzen() {
   reise.emoji = null
   reise.kategorie = null
   reise.unterkategorie = null
+  reise.absolvent = null
 }

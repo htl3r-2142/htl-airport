@@ -21,6 +21,10 @@ html {
     /* Reise-Karte */
   --c-meer: #0b1a30;
   --c-grenze: #5b7fb5;
+  --c-land: #1f3558;
+  --c-land-heimat: #2e4d7e;              /* Österreich */
+  --c-land-ziel: #7d5c1e;                /* Land des Zielorts */
+  --c-route: var(--c-accent);
 
   /* Bordkarte (helles Papier) */
   --c-ticket: #f6f4ef;

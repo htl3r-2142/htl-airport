@@ -1,17 +1,212 @@
-{ "absolventen": [
-    {
-      "id": "b1",
-      "beispiel": true,
-      "anzeigename": "Lena",
-      "avatar": "eule",
-      "unterkategorie": "it-security",
-      "taetigkeit": "Security-Analystin",
-      "bereich": "Große Firma",
-      "hochschule": "",
-      "stadt": "Graz",
-      "land": "Österreich",
-      "lat": 47.07,
-      "lon": 15.44,
-      "satz": "Hab keine Angst vor Fehlern – da lernst du am meisten."
+[
+  {
+    "id": 1,
+    "avatar": "01_wal.svg",
+    "vorname": "Absolvent 1",
+    "weg": "Selbstständig",
+    "bereich": "Startup",
+    "taetigkeit": "App-Entwicklung",
+    "arbeitsbereich": "Selbstständig / eigene Firma",
+    "bildungseinrichtung": null,
+    "standort": {
+      "land": "USA",
+      "stadt": "San Francisco",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    "botschaft": "Fang einfach an – deine erste Idee muss nicht perfekt sein.",
+    "wettbewerbe": {
+      "teilgenommen": true,
+      "namen": ["Jugend Innovativ", "Coding Contest"]
     }
-] }
+  },
+  {
+    "id": 2,
+    "avatar": "02_panda.svg",
+    "vorname": "Absolvent 2",
+    "weg": "Selbstständig",
+    "bereich": "Freelancer",
+    "taetigkeit": "Webentwicklung",
+    "arbeitsbereich": "Selbstständig / eigene Firma",
+    "bildungseinrichtung": null,
+    "standort": {
+      "land": "Österreich",
+      "stadt": "Innsbruck",
+      "lat": 47.2692,
+      "lng": 11.4041
+    },
+    "botschaft": "Lern, dir deine Zeit gut einzuteilen – das zahlt sich später aus.",
+    "wettbewerbe": {
+      "teilgenommen": false,
+      "namen": []
+    }
+  },
+  {
+    "id": 3,
+    "avatar": "03_phoenix.svg",
+    "vorname": "Absolvent 3",
+    "weg": "Selbstständig",
+    "bereich": "Eigene Agentur",
+    "taetigkeit": "Social Media & Videoproduktion",
+    "arbeitsbereich": "Selbstständig / eigene Firma",
+    "bildungseinrichtung": null,
+    "standort": {
+      "land": "Österreich",
+      "stadt": "Salzburg",
+      "lat": 47.8095,
+      "lng": 13.055
+    },
+    "botschaft": "Such dir Leute, mit denen du gerne zusammenarbeitest.",
+    "wettbewerbe": {
+      "teilgenommen": true,
+      "namen": ["Media Literacy Award"]
+    }
+  },
+  {
+    "id": 4,
+    "avatar": "04_roboter.svg",
+    "vorname": "Absolvent 4",
+    "weg": "Studieren",
+    "bereich": "Universität",
+    "taetigkeit": "Informationstechnik",
+    "arbeitsbereich": "Universität",
+    "bildungseinrichtung": "Universität Klagenfurt",
+    "standort": {
+      "land": "Österreich",
+      "stadt": "Klagenfurt",
+      "lat": 46.6247,
+      "lng": 14.3053
+    },
+    "botschaft": "Mathe ist nicht dein Feind – bleib dran, es lohnt sich.",
+    "wettbewerbe": {
+      "teilgenommen": true,
+      "namen": ["Biber der Informatik"]
+    }
+  },
+  {
+    "id": 5,
+    "avatar": "05_schmetterling.svg",
+    "vorname": "Absolvent 5",
+    "weg": "Studieren",
+    "bereich": "Fachhochschule",
+    "taetigkeit": "Mobile Software Development",
+    "arbeitsbereich": "Fachhochschule",
+    "bildungseinrichtung": "FH Oberösterreich, Campus Hagenberg",
+    "standort": {
+      "land": "Österreich",
+      "stadt": "Hagenberg",
+      "lat": 48.3687,
+      "lng": 14.5167
+    },
+    "botschaft": "Frag nach, wenn du etwas nicht verstehst – das machen alle.",
+    "wettbewerbe": {
+      "teilgenommen": false,
+      "namen": []
+    }
+  },
+  {
+    "id": 6,
+    "avatar": "06_loewe.svg",
+    "vorname": "Absolvent 6",
+    "weg": "Studieren",
+    "bereich": "Studium im Ausland",
+    "taetigkeit": "Computer Science",
+    "arbeitsbereich": "Universität",
+    "bildungseinrichtung": "Tsinghua University",
+    "standort": {
+      "land": "China",
+      "stadt": "Peking",
+      "lat": 39.9042,
+      "lng": 116.4074
+    },
+    "botschaft": "Die Welt ist groß – trau dich, sie dir anzuschauen!",
+    "wettbewerbe": {
+      "teilgenommen": true,
+      "namen": ["Österreichische Informatik-Olympiade"]
+    }
+  },
+  {
+    "id": 7,
+    "avatar": "07_pinguin.svg",
+    "vorname": "Absolvent 7",
+    "weg": "Angestellt",
+    "bereich": "Softwareentwicklung",
+    "taetigkeit": "Frontend-Entwicklung",
+    "arbeitsbereich": "Große Firma",
+    "bildungseinrichtung": null,
+    "standort": {
+      "land": "Österreich",
+      "stadt": "Linz",
+      "lat": 48.3069,
+      "lng": 14.2858
+    },
+    "botschaft": "Trau dich, Neues auszuprobieren und hab keine Angst vor Fehlern!",
+    "wettbewerbe": {
+      "teilgenommen": true,
+      "namen": ["Jugend Innovativ", "Coding Contest"]
+    }
+  },
+  {
+    "id": 8,
+    "avatar": "08_eule.svg",
+    "vorname": "Absolvent 8",
+    "weg": "Angestellt",
+    "bereich": "Webdesign & Medien",
+    "taetigkeit": "UX/UI-Design",
+    "arbeitsbereich": "Werbeagentur",
+    "bildungseinrichtung": null,
+    "standort": {
+      "land": "Österreich",
+      "stadt": "Graz",
+      "lat": 47.0707,
+      "lng": 15.4395
+    },
+    "botschaft": "Zeichne, gestalte, probier aus – jedes Projekt macht dich besser.",
+    "wettbewerbe": {
+      "teilgenommen": false,
+      "namen": []
+    }
+  },
+  {
+    "id": 9,
+    "avatar": "01_wal.svg",
+    "vorname": "Absolvent 9",
+    "weg": "Angestellt",
+    "bereich": "IT-Security",
+    "taetigkeit": "Penetration Testing",
+    "arbeitsbereich": "Bank",
+    "bildungseinrichtung": null,
+    "standort": {
+      "land": "Schweiz",
+      "stadt": "Zürich",
+      "lat": 47.3769,
+      "lng": 8.5417
+    },
+    "botschaft": "Sei neugierig, wie Dinge funktionieren – und wie man sie schützt.",
+    "wettbewerbe": {
+      "teilgenommen": true,
+      "namen": ["Cyber Security Challenge Austria"]
+    }
+  },
+  {
+    "id": 10,
+    "avatar": "02_panda.svg",
+    "vorname": "Absolvent 10",
+    "weg": "Angestellt",
+    "bereich": "Projektmanagement",
+    "taetigkeit": "IT-Projektleitung",
+    "arbeitsbereich": "Große Firma",
+    "bildungseinrichtung": null,
+    "standort": {
+      "land": "Deutschland",
+      "stadt": "München",
+      "lat": 48.1351,
+      "lng": 11.582
+    },
+    "botschaft": "Im Team schafft man mehr als allein – hör den anderen gut zu.",
+    "wettbewerbe": {
+      "teilgenommen": false,
+      "namen": []
+    }
+  }
+]

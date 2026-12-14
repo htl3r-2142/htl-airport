@@ -10,3 +10,6 @@ Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://
   und anderen (naturalearthdata.com), Bjørn Sandvik 
   Wikimedia Commons
   https://commons.wikimedia.org/wiki/File:BlankMap-Equirectangular.svg
+- Ländergrenzen der Reise-Karte: Paket „world-atlas“ (countries-50m.json,
+  ISC-Lizenz), Daten von Natural Earth (gemeinfrei)
+  https://github.com/topojson/world-atlas – https://www.naturalearthdata.com
